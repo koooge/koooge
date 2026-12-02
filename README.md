@@ -6,7 +6,7 @@
 - [koooge/ubuntu-provisionings](https://github.com/koooge/ubuntu-provisionings) - Provisioning files for Ubuntu (2 weeks ago)
 - [koooge/dotfiles](https://github.com/koooge/dotfiles) - my dotfiles (2 weeks ago)
 - [koooge/blog](https://github.com/koooge/blog) - Wannabe engineer&#39;s blog (2 weeks ago)
-- [koooge/yomikazu](https://github.com/koooge/yomikazu) - Narrator ranking (4 weeks ago)
+- [koooge/yomikazu](https://github.com/koooge/yomikazu) - Narrator ranking (1 month ago)
 - [vectordotdev/helm-charts](https://github.com/vectordotdev/helm-charts) - Helm charts for Vector. (9 months ago)
 
 #### 🔨 My recent Pull Requests
