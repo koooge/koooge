@@ -3,7 +3,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [koooge/blog](https://github.com/koooge/blog) - Wannabe engineer&#39;s blog (6 days ago)
+- [koooge/blog](https://github.com/koooge/blog) - Wannabe engineer&#39;s blog (1 week ago)
 - [koooge/ubuntu-provisionings](https://github.com/koooge/ubuntu-provisionings) - Provisioning files for Ubuntu (3 weeks ago)
 - [koooge/dotfiles](https://github.com/koooge/dotfiles) - my dotfiles (3 weeks ago)
 - [koooge/yomikazu](https://github.com/koooge/yomikazu) - Narrator ranking (1 month ago)
@@ -11,7 +11,7 @@
 
 #### 🔨 My recent Pull Requests
 
-- [feat: add Last.fm author profile icon](https://github.com/koooge/hugo-theme-geppaku/pull/76) on [koooge/hugo-theme-geppaku](https://github.com/koooge/hugo-theme-geppaku) (6 days ago)
+- [feat: add Last.fm author profile icon](https://github.com/koooge/hugo-theme-geppaku/pull/76) on [koooge/hugo-theme-geppaku](https://github.com/koooge/hugo-theme-geppaku) (1 week ago)
 - [fix: invert SlideShare icon inside a square background](https://github.com/koooge/hugo-theme-geppaku/pull/71) on [koooge/hugo-theme-geppaku](https://github.com/koooge/hugo-theme-geppaku) (3 weeks ago)
 - [feat: add SlideShare author profile icon](https://github.com/koooge/hugo-theme-geppaku/pull/70) on [koooge/hugo-theme-geppaku](https://github.com/koooge/hugo-theme-geppaku) (3 weeks ago)
 - [feat: configure author links and share buttons in display order](https://github.com/koooge/hugo-theme-geppaku/pull/69) on [koooge/hugo-theme-geppaku](https://github.com/koooge/hugo-theme-geppaku) (1 month ago)
