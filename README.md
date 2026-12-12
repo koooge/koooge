@@ -12,7 +12,7 @@
 #### 🔨 My recent Pull Requests
 
 - [feat: add Last.fm author profile icon](https://github.com/koooge/hugo-theme-geppaku/pull/76) on [koooge/hugo-theme-geppaku](https://github.com/koooge/hugo-theme-geppaku) (1 week ago)
-- [fix: invert SlideShare icon inside a square background](https://github.com/koooge/hugo-theme-geppaku/pull/71) on [koooge/hugo-theme-geppaku](https://github.com/koooge/hugo-theme-geppaku) (3 weeks ago)
-- [feat: add SlideShare author profile icon](https://github.com/koooge/hugo-theme-geppaku/pull/70) on [koooge/hugo-theme-geppaku](https://github.com/koooge/hugo-theme-geppaku) (3 weeks ago)
+- [fix: invert SlideShare icon inside a square background](https://github.com/koooge/hugo-theme-geppaku/pull/71) on [koooge/hugo-theme-geppaku](https://github.com/koooge/hugo-theme-geppaku) (4 weeks ago)
+- [feat: add SlideShare author profile icon](https://github.com/koooge/hugo-theme-geppaku/pull/70) on [koooge/hugo-theme-geppaku](https://github.com/koooge/hugo-theme-geppaku) (4 weeks ago)
 - [feat: configure author links and share buttons in display order](https://github.com/koooge/hugo-theme-geppaku/pull/69) on [koooge/hugo-theme-geppaku](https://github.com/koooge/hugo-theme-geppaku) (1 month ago)
 - [fix: scope archive listings and preserve language in sidebar links](https://github.com/koooge/hugo-theme-geppaku/pull/68) on [koooge/hugo-theme-geppaku](https://github.com/koooge/hugo-theme-geppaku) (1 month ago)
